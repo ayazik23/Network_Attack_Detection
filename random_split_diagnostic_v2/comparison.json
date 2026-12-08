@@ -1,0 +1,49 @@
+{
+  "status": "executed exploratory validation diagnostic",
+  "protocol": "random unique development rows; final test excluded; same class quotas",
+  "block_validation": {
+    "macro_f1": 0.8820810116620821,
+    "accuracy": 0.9988946369977942,
+    "benign_fpr": 0.00014385853527076886,
+    "udp_recall": 1.0
+  },
+  "random_validation": {
+    "macro_f1": 0.9547500629407315,
+    "accuracy": 0.9993153720143996,
+    "benign_fpr": 0.00022154214431691077,
+    "udp_recall": 0.9923076923076923
+  },
+  "confusion": [
+    [
+      1042460,
+      180,
+      51,
+      0
+    ],
+    [
+      256,
+      111284,
+      0,
+      162
+    ],
+    [
+      163,
+      10,
+      50078,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      387
+    ]
+  ],
+  "difference": {
+    "macro_f1": 0.07266905127864942,
+    "accuracy": 0.00042073501660533363,
+    "benign_fpr": 7.768360904614191e-05,
+    "udp_recall": -0.007692307692307665
+  },
+  "limitation": "No exact duplicate leakage; changed group assignment and composition. Not causal, not an independent final test. RF parameters were selected on the original block validation."
+}
