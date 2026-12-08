@@ -1,0 +1,24 @@
+{
+  "protocol": "Global canonical float32 deduplication, first observed representative assigned by 2-minute block; original connected-group isolation relaxed",
+  "representative_blocks_per_class": {
+    "Benign": 446,
+    "LOIC-HTTP": 41,
+    "HOIC": 12,
+    "LOIC-UDP": 18
+  },
+  "solver": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "minimum_blocks_per_class_per_partition": 3,
+  "target": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "split_created": true,
+  "limitation": "No canonical vector occurs twice; temporal blocks are disjoint, but original connected groups and sessions may span partitions.",
+  "actual_total_fractions": {
+    "train": 0.6003109344848584,
+    "validation": 0.20120643648743214,
+    "test": 0.19848262902770944
+  },
+  "original_groups_spanning_partitions": 3
+}

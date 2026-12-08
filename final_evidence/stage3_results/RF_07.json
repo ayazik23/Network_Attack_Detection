@@ -1,0 +1,42 @@
+{
+  "id": "RF_07",
+  "kind": "RF",
+  "params": {
+    "n_estimators": 120,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "alpha": 0,
+  "fit_seconds": 17.050728800008073,
+  "feasible": true,
+  "confusion": [
+    [
+      1042538,
+      126,
+      27,
+      0
+    ],
+    [
+      392,
+      110632,
+      0,
+      678
+    ],
+    [
+      118,
+      0,
+      50133,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      390
+    ]
+  ],
+  "macro_f1": 0.8819603096535016,
+  "accuracy": 0.9988871683288604,
+  "benign_fpr": 0.00014673570597611985,
+  "udp_recall": 1.0
+}

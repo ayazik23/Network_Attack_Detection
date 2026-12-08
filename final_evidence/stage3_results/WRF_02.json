@@ -1,0 +1,42 @@
+{
+  "id": "WRF_02",
+  "kind": "WRF",
+  "params": {
+    "n_estimators": 40,
+    "max_depth": null,
+    "max_features": "sqrt"
+  },
+  "alpha": 0.5,
+  "fit_seconds": 5.585448799887672,
+  "feasible": true,
+  "confusion": [
+    [
+      1042497,
+      170,
+      24,
+      0
+    ],
+    [
+      269,
+      110756,
+      0,
+      677
+    ],
+    [
+      41,
+      0,
+      50210,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      390
+    ]
+  ],
+  "macro_f1": 0.8823613061134268,
+  "accuracy": 0.9990199446654617,
+  "benign_fpr": 0.00018605703895013814,
+  "udp_recall": 1.0
+}

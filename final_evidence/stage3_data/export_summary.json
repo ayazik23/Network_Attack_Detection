@@ -1,0 +1,56 @@
+{
+  "complete": true,
+  "classes": [
+    "Benign",
+    "LOIC-HTTP",
+    "HOIC",
+    "LOIC-UDP"
+  ],
+  "features": 76,
+  "seed": 42,
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "split_sha256": "57bff39d8b0ff2781b2c9740330c46d8a5a891fbe7ffc8958b470b4c8ecab32e",
+  "full_counts": {
+    "train": [
+      3128009,
+      348181,
+      118098,
+      1000
+    ],
+    "validation": [
+      1042691,
+      111702,
+      50251,
+      390
+    ],
+    "test": [
+      1042740,
+      115129,
+      30512,
+      340
+    ]
+  },
+  "exported_counts": {
+    "train": [
+      260212,
+      28964,
+      9824,
+      1000
+    ],
+    "validation": [
+      1042691,
+      111702,
+      50251,
+      390
+    ],
+    "test": [
+      1042740,
+      115129,
+      30512,
+      340
+    ]
+  },
+  "sampling": "Uniform without replacement within training classes, proportional among non-UDP classes, all training UDP retained; validation/test full; no feature preprocessing fitted yet."
+}

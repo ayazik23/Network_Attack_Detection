@@ -1,0 +1,9 @@
+{
+  "export_sha256": "36532f47a9d4e6a3ab64fba6ec49dad06d329605186c1a48e9db3190d52b3524",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "sklearn": "1.9.1",
+  "xgboost": "3.4.1",
+  "jobs": 2,
+  "seed": 42
+}

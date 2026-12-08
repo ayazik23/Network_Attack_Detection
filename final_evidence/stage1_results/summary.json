@@ -1,0 +1,41 @@
+{
+  "smoke_only": false,
+  "minutes": 2,
+  "features": 76,
+  "counts": {
+    "raw_rows": 8997323,
+    "excluded_label_or_timestamp": 0,
+    "raw_LOIC-HTTP": 576191,
+    "raw_Benign": 7733390,
+    "raw_HOIC": 686012,
+    "raw_LOIC-UDP": 1730,
+    "valid_rows": 8997323,
+    "duplicate_excess_rows": 3008280,
+    "unique_Benign": 5213440,
+    "unique_HOIC": 198861,
+    "unique_LOIC-HTTP": 575012,
+    "unique_LOIC-UDP": 1730
+  },
+  "time_blocks": 446,
+  "connected_groups": 39,
+  "groups_per_class": {
+    "Benign": 39,
+    "LOIC-HTTP": 1,
+    "HOIC": 1,
+    "LOIC-UDP": 13
+  },
+  "necessary_coverage_condition": false,
+  "note": "At least nine groups per class is necessary, not sufficient, for three groups per class in each partition. No split or model has been fitted.",
+  "manifest": [
+    {
+      "file": "Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv",
+      "size": 4054925350,
+      "sha256": "7287a4d7740a1dddbf330ceb2beb6a4889d33ba63674558a68b5eb50d16711df"
+    },
+    {
+      "file": "Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv",
+      "size": 328893673,
+      "sha256": "a5f4a1c2689e0aa6566c03a58466de9c407c0be0cbd3cc69306544026611be04"
+    }
+  ]
+}

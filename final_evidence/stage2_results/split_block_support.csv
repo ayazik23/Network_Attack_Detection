@@ -1,0 +1,4 @@
+partition,Benign,LOIC-HTTP,HOIC,LOIC-UDP
+train,232,19,6,10
+validation,137,15,3,4
+test,77,7,3,4
